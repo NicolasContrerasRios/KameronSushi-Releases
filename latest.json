@@ -1,8 +1,8 @@
 {
-  "version": "0.12.0",
-  "url": "https://github.com/NicolasContrerasRios/KameronSushi-Releases/releases/download/v0.12.0/KameronSushi-Escritorio-0.12.0-win-x64.zip",
-  "sha256": "307689F11A4B419C1F131E580154C4545CBC4116247DEE6C1291CCF55BB60ED5",
+  "version": "0.14.0",
+  "url": "https://github.com/NicolasContrerasRios/KameronSushi-Releases/releases/download/v0.14.0/KameronSushi-Escritorio-0.14.0-win-x64.zip",
+  "sha256": "FACF8378BF97C870E5A776F9A130EE021D131E0CA24BD130DA418843AE20B6E8",
   "mandatory": false,
   "minimumVersion": "0.9.0",
-  "notes": "Flujo completo de promociones de rolls, selección de cortes, envolturas y salsas; disponibilidad visible en Caja y mejoras táctiles de administración."
+  "notes": "Pedidos y cocina en vivo; delivery con nombre, zona y costo de envío; avisos por WhatsApp según el estado; disponibilidad de productos con un toque y colores en administración."
 }
