@@ -1,8 +1,8 @@
 {
-  "version": "0.14.2",
-  "url": "https://github.com/NicolasContrerasRios/KameronSushi-Releases/releases/download/v0.14.2/KameronSushi-Escritorio-0.14.2-win-x64.zip",
-  "sha256": "444121AE3848A141197D8DF8CF69003CC98527C43040D94C95B86654222DDF31",
+  "version": "0.14.3",
+  "url": "https://github.com/NicolasContrerasRios/KameronSushi-Releases/releases/download/v0.14.3/KameronSushi-Escritorio-0.14.3-win-x64.zip",
+  "sha256": "875CB41D7BC61D632DA6BE105D6C93778746552290ECB1D8B347C3D6742D3544",
   "mandatory": false,
   "minimumVersion": "0.9.0",
-  "notes": "Acceso del personal con nombre completo o correo y el mismo PIN; recordatorio de usuario y acceso temporal sin conexión para la última cuenta verificada. Incluye las ventanas independientes y mejoras de Caja de la versión anterior."
+  "notes": "Administración más compacta, formularios de creación y edición con explicaciones y ejemplos, desplazamiento en formularios extensos y pestaña Publicidad retirada. Incluye el acceso con nombre o correo y las mejoras de Caja anteriores."
 }
