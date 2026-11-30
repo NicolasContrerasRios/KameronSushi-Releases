@@ -1,8 +1,8 @@
 {
-  "version": "0.14.1",
-  "url": "https://github.com/NicolasContrerasRios/KameronSushi-Releases/releases/download/v0.14.1/KameronSushi-Escritorio-0.14.1-win-x64.zip",
-  "sha256": "16BC0BD2BA6B0C0DEA12D9C3BDC2F054122CC792139451F2662CE4DC3038D774",
+  "version": "0.14.2",
+  "url": "https://github.com/NicolasContrerasRios/KameronSushi-Releases/releases/download/v0.14.2/KameronSushi-Escritorio-0.14.2-win-x64.zip",
+  "sha256": "444121AE3848A141197D8DF8CF69003CC98527C43040D94C95B86654222DDF31",
   "mandatory": false,
   "minimumVersion": "0.9.0",
-  "notes": "Caja, Cocina y Administración en ventanas independientes; reserva del número al entrar al cobro; catálogo y selectores compactos; categorías por páginas; barra inferior de acciones; buscador de productos y cierre operativo del delivery al despachar."
+  "notes": "Acceso del personal con nombre completo o correo y el mismo PIN; recordatorio de usuario y acceso temporal sin conexión para la última cuenta verificada. Incluye las ventanas independientes y mejoras de Caja de la versión anterior."
 }
