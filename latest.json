@@ -1,8 +1,8 @@
 {
-  "version": "0.14.3",
-  "url": "https://github.com/NicolasContrerasRios/KameronSushi-Releases/releases/download/v0.14.3/KameronSushi-Escritorio-0.14.3-win-x64.zip",
-  "sha256": "875CB41D7BC61D632DA6BE105D6C93778746552290ECB1D8B347C3D6742D3544",
+  "version": "0.14.4",
+  "url": "https://github.com/NicolasContrerasRios/KameronSushi-Releases/releases/download/v0.14.4/KameronSushi-Escritorio-0.14.4-win-x64.zip",
+  "sha256": "0DE226D57960CE950B2719932157347145024940A5A0CB93675163F7FB6EDE31",
   "mandatory": false,
   "minimumVersion": "0.9.0",
-  "notes": "Administración más compacta, formularios de creación y edición con explicaciones y ejemplos, desplazamiento en formularios extensos y pestaña Publicidad retirada. Incluye el acceso con nombre o correo y las mejoras de Caja anteriores."
+  "notes": "Caja 1 y Caja 2 con pedidos independientes en el mismo PC; panel de salsas extras con precios por sabor; categoría Canjear puntos y billetes en cuadrícula para evitar recortes. Incluye las mejoras de Administración e inicio de sesión anteriores."
 }
