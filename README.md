@@ -5,10 +5,10 @@ Kameron Sushi. No contiene el código fuente, credenciales ni datos del restaura
 
 ## Aplicación de escritorio
 
-La versión piloto actual es **0.14.4** para Windows 10/11 de 64 bits.
+La versión piloto actual es **0.14.5** para Windows 10/11 de 64 bits.
 
 1. Abre la sección [Releases](https://github.com/NicolasContrerasRios/KameronSushi-Releases/releases).
-2. Descarga `KameronSushi-Escritorio-0.14.4-win-x64.zip`.
+2. Descarga `KameronSushi-Escritorio-0.14.5-win-x64.zip`.
 3. Extrae el ZIP completo.
 4. Ejecuta `Instalar-KameronSushi.cmd`.
 
@@ -28,6 +28,9 @@ Mantiene los pedidos en vivo, delivery por zonas, WhatsApp e impresión comparti
 
 Incluye Caja 1 y Caja 2 para pedidos independientes en un mismo PC, salsas extras por sabor,
 categoría Canjear puntos y botones de billetes compactos que se adaptan al espacio disponible.
+
+Al salir de una caja vacía o descartar un pedido, se limpian el cliente y su teléfono
+para evitar asociar la cuenta anterior a una nueva venta.
 
 ## Seguridad
 

@@ -1,8 +1,8 @@
 {
-  "version": "0.14.4",
-  "url": "https://github.com/NicolasContrerasRios/KameronSushi-Releases/releases/download/v0.14.4/KameronSushi-Escritorio-0.14.4-win-x64.zip",
-  "sha256": "0DE226D57960CE950B2719932157347145024940A5A0CB93675163F7FB6EDE31",
+  "version": "0.14.5",
+  "url": "https://github.com/NicolasContrerasRios/KameronSushi-Releases/releases/download/v0.14.5/KameronSushi-Escritorio-0.14.5-win-x64.zip",
+  "sha256": "19BE63DC1A6E7EA5063BEF3F32932EC18255D5278C4C8BE8332C677EC68BB632",
   "mandatory": false,
   "minimumVersion": "0.9.0",
-  "notes": "Caja 1 y Caja 2 con pedidos independientes en el mismo PC; panel de salsas extras con precios por sabor; categoría Canjear puntos y billetes en cuadrícula para evitar recortes. Incluye las mejoras de Administración e inicio de sesión anteriores."
+  "notes": "Caja 1 y Caja 2 olvidan el cliente y su teléfono al salir de una caja vacía o descartar un pedido. Seguir editando conserva la cuenta del pedido actual y cada caja sigue siendo independiente. Incluye las mejoras anteriores."
 }
