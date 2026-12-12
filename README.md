@@ -5,10 +5,10 @@ Kameron Sushi. No contiene el código fuente, credenciales ni datos del restaura
 
 ## Aplicación de escritorio
 
-La versión piloto actual es **0.14.5** para Windows 10/11 de 64 bits.
+La versión piloto actual es **0.14.6** para Windows 10/11 de 64 bits.
 
 1. Abre la sección [Releases](https://github.com/NicolasContrerasRios/KameronSushi-Releases/releases).
-2. Descarga `KameronSushi-Escritorio-0.14.5-win-x64.zip`.
+2. Descarga `KameronSushi-Escritorio-0.14.6-win-x64.zip`.
 3. Extrae el ZIP completo.
 4. Ejecuta `Instalar-KameronSushi.cmd`.
 
@@ -31,6 +31,10 @@ categoría Canjear puntos y botones de billetes compactos que se adaptan al espa
 
 Al salir de una caja vacía o descartar un pedido, se limpian el cliente y su teléfono
 para evitar asociar la cuenta anterior a una nueva venta.
+
+El icono del ejecutable y las ventanas usa el logo del local. Administración > Horarios y pedidos
+permite configurar horarios por día, corte anticipado y pausa/ampliación de recepción Android.
+Configura los horarios reales y activa el control automático; el cierre y arqueo de caja siguen siendo manuales.
 
 ## Seguridad
 
