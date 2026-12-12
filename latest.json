@@ -1,8 +1,8 @@
 {
-  "version": "0.14.6",
-  "url": "https://github.com/NicolasContrerasRios/KameronSushi-Releases/releases/download/v0.14.6/KameronSushi-Escritorio-0.14.6-win-x64.zip",
-  "sha256": "E05FB5162323590C25B61A79C333503F383113CE3C63EDDC3D6D1BAE5979D98A",
+  "version": "0.14.7",
+  "url": "https://github.com/NicolasContrerasRios/KameronSushi-Releases/releases/download/v0.14.7/KameronSushi-Escritorio-0.14.7-win-x64.zip",
+  "sha256": "15B7FF5E7B83C1DEB8102A3ED216875A926866EAD9ABD3A6120A76102268AFDF",
   "mandatory": false,
   "minimumVersion": "0.9.0",
-  "notes": "Logo del local como icono y nueva configuración de horarios por día para recibir pedidos Android, con corte anticipado, pausa y ampliación temporal. Configura y activa los horarios en Administración > Horarios y pedidos. El arqueo de caja sigue siendo manual."
+  "notes": "Corrige el error al iniciar de 0.14.6 causado por la carga del icono. Incluye logo del local y horarios de recepción por día. Configura y activa los horarios en Administración > Horarios y pedidos."
 }
