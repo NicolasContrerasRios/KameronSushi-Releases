@@ -1,8 +1,8 @@
 {
-  "version": "0.14.11",
-  "url": "https://github.com/NicolasContrerasRios/KameronSushi-Releases/releases/download/v0.14.11/KameronSushi-Escritorio-0.14.11-win-x64.zip",
-  "sha256": "7E445D0828BA1A58532C44AFC7107021D529211C82B2F6B67FC01CDC4A398571",
+  "version": "0.14.12",
+  "url": "https://github.com/NicolasContrerasRios/KameronSushi-Releases/releases/download/v0.14.12/KameronSushi-Escritorio-0.14.12-win-x64.zip",
+  "sha256": "294C178AAFE528039CC7556B1B02C1BC281B995CB72711F3A17462F09D009CDC",
   "mandatory": false,
   "minimumVersion": "0.9.0",
-  "notes": "Agrega eliminación del historial local, aderezos gratis, marcas y disponibilidad de bebidas, calendario de promociones y precios en caja. Incluye el perfil Solicitudes para tiempos de preparación. Google permite crear cuentas; los pedidos y pagos Android permanecen suspendidos."
+  "notes": "Caja pide el nombre del cliente al finalizar retiros cuando todavía no se conoce. Delivery reutiliza su nombre y teléfono sin pedirlos de nuevo. El nombre se conserva en pedido, comanda, comprobante y ventas pendientes de sincronizar, sin crear cuentas de clientes."
 }
