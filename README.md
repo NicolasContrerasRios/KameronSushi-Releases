@@ -5,10 +5,10 @@ Kameron Sushi. No contiene el código fuente, credenciales ni datos del restaura
 
 ## Aplicación de escritorio
 
-La versión piloto actual es **0.14.10** para Windows 10/11 de 64 bits.
+La versión piloto actual es **0.14.11** para Windows 10/11 de 64 bits.
 
 1. Abre la sección [Releases](https://github.com/NicolasContrerasRios/KameronSushi-Releases/releases).
-2. Descarga `KameronSushi-Escritorio-0.14.10-win-x64.zip`.
+2. Descarga `KameronSushi-Escritorio-0.14.11-win-x64.zip`.
 3. Extrae el ZIP completo.
 4. Ejecuta `Instalar-KameronSushi.cmd`.
 
@@ -40,6 +40,11 @@ Caja > Pedidos permite reembolsar pagos de Mercado Pago total o parcialmente. So
 motivo y una confirmación final, muestra el saldo pendiente y conserva el comprobante de la operación.
 
 Administración incluye el botón Abrir gaveta, que envía la apertura a la impresora guardada sin imprimir un comprobante.
+
+La versión 0.14.11 agrega eliminación del historial local por PC, aderezos gratis en la comanda,
+opciones y disponibilidad de bebidas, calendario de promociones y precios bajo cada producto de caja.
+Incluye el perfil Solicitudes para responder tiempos de preparación cuando se habiliten pedidos móviles.
+Las cuentas Google se crean normalmente; los pedidos y pagos Android permanecen suspendidos temporalmente.
 
 ## Seguridad
 
