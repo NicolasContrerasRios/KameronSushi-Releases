@@ -1,8 +1,8 @@
 {
-  "version": "0.14.12",
-  "url": "https://github.com/NicolasContrerasRios/KameronSushi-Releases/releases/download/v0.14.12/KameronSushi-Escritorio-0.14.12-win-x64.zip",
-  "sha256": "294C178AAFE528039CC7556B1B02C1BC281B995CB72711F3A17462F09D009CDC",
+  "version": "0.14.13",
+  "url": "https://github.com/NicolasContrerasRios/KameronSushi-Releases/releases/download/v0.14.13/KameronSushi-Escritorio-0.14.13-win-x64.zip",
+  "sha256": "EC2CFB23D07493824AC65E256A5947418E9DB77FAEC2987B1869ADC70DFAE56B",
   "mandatory": false,
   "minimumVersion": "0.9.0",
-  "notes": "Caja pide el nombre del cliente al finalizar retiros cuando todavía no se conoce. Delivery reutiliza su nombre y teléfono sin pedirlos de nuevo. El nombre se conserva en pedido, comanda, comprobante y ventas pendientes de sincronizar, sin crear cuentas de clientes."
+  "notes": "Nuevo Por pagar: guarda el pedido e imprime comanda; desde Pedidos permite Cobrar e imprime solo el comprobante al pagar, sin duplicar el pedido. Incluye teléfono desde teclado con mínimo 4 dígitos e impresión separada por cada 10 cortes. Requiere conexión para pedidos por pagar; se deben cobrar o cancelar antes de cerrar turno."
 }
