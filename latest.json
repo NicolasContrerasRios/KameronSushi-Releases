@@ -1,8 +1,8 @@
 {
-  "version": "0.14.13",
-  "url": "https://github.com/NicolasContrerasRios/KameronSushi-Releases/releases/download/v0.14.13/KameronSushi-Escritorio-0.14.13-win-x64.zip",
-  "sha256": "EC2CFB23D07493824AC65E256A5947418E9DB77FAEC2987B1869ADC70DFAE56B",
+  "version": "0.14.14",
+  "url": "https://github.com/NicolasContrerasRios/KameronSushi-Releases/releases/download/v0.14.14/KameronSushi-Escritorio-0.14.14-win-x64.zip",
+  "sha256": "60A4B5BF32BDC37729E4376A03FA857E17BCC4E1730963BE0A018427FC47DC91",
   "mandatory": false,
   "minimumVersion": "0.9.0",
-  "notes": "Nuevo Por pagar: guarda el pedido e imprime comanda; desde Pedidos permite Cobrar e imprime solo el comprobante al pagar, sin duplicar el pedido. Incluye teléfono desde teclado con mínimo 4 dígitos e impresión separada por cada 10 cortes. Requiere conexión para pedidos por pagar; se deben cobrar o cancelar antes de cerrar turno."
+  "notes": "Comanda simplificada con número y envoltura en negrita y letra más grande. Productos idénticos agrupados por cantidad, con botones + y − en la lista de caja y bloqueo durante el cobro. Los canjes respetan puntos, stock y límites. Un contacto de cuatro dígitos no habilita WhatsApp. El comprobante del cliente conserva el detalle completo."
 }

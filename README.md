@@ -5,10 +5,10 @@ Kameron Sushi. No contiene el código fuente, credenciales ni datos del restaura
 
 ## Aplicación de escritorio
 
-La versión piloto actual es **0.14.13** para Windows 10/11 de 64 bits.
+La versión piloto actual es **0.14.14** para Windows 10/11 de 64 bits.
 
 1. Abre la sección [Releases](https://github.com/NicolasContrerasRios/KameronSushi-Releases/releases).
-2. Descarga `KameronSushi-Escritorio-0.14.13-win-x64.zip`.
+2. Descarga `KameronSushi-Escritorio-0.14.14-win-x64.zip`.
 3. Extrae el ZIP completo.
 4. Ejecuta `Instalar-KameronSushi.cmd`.
 
@@ -55,6 +55,13 @@ se completa el pago del mismo pedido y se imprime únicamente el comprobante, si
 Los pendientes requieren conexión y deben cobrarse o cancelarse antes de cerrar el turno.
 También permite escribir el contacto desde teclado con mínimo 4 dígitos y separa las promociones
 en grupos de 10 cortes, con envolturas y salsas en líneas independientes al imprimir.
+
+La versión 0.14.14 simplifica la comanda: cada roll muestra número y envoltura en negrita
+y con letra más grande, conservando las salsas, aderezos y bebidas elegidas. Los productos
+idénticos se agrupan por cantidad. La lista izquierda de caja incluye botones + y −,
+bloqueados durante el cobro; los canjes respetan puntos, stock y límites. Los contactos
+de cuatro dígitos ya no habilitan WhatsApp mediante el teléfono de la cuenta asociada.
+El comprobante del cliente conserva su detalle completo.
 
 ## Seguridad
 
