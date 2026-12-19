@@ -1,8 +1,8 @@
 {
-  "version": "0.14.15",
-  "url": "https://github.com/NicolasContrerasRios/KameronSushi-Releases/releases/download/v0.14.15/KameronSushi-Escritorio-0.14.15-win-x64.zip",
-  "sha256": "93F15619A1ADD7BA2C32C0790F47B8C93BCF1A975B9AAD771292D800545A1775",
+  "version": "0.14.16",
+  "url": "https://github.com/NicolasContrerasRios/KameronSushi-Releases/releases/download/v0.14.16/KameronSushi-Escritorio-0.14.16-win-x64.zip",
+  "sha256": "4AC8AF14561CCACAA8C663BE01E1C4E731DFAA98FDC8BA065133EBC9A01C5F3A",
   "mandatory": false,
   "minimumVersion": "0.9.0",
-  "notes": "Comanda con número y envoltura juntos, grandes y en negrita, sin ingredientes ni rangos de cortes. Solo las promociones muestran CANTIDAD y agrupan números con igual envoltura, por ejemplo 2 x 10 Ciboulette. En los rolls individuales, la cantidad aparece únicamente en el encabezado del producto. Se mantienen salsas, aderezos y bebidas elegidas."
+  "notes": "Caja adaptada a media pantalla con nombres completos y columnas según el espacio. Números sin ingredientes en lista con desplazamiento táctil, sin paginadores. Avance automático al elegir número, envoltura y salsa. Conserva revisión de promociones, recargos y límites de repetición."
 }
