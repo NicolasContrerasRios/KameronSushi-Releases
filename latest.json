@@ -1,8 +1,8 @@
 {
-  "version": "0.14.16",
-  "url": "https://github.com/NicolasContrerasRios/KameronSushi-Releases/releases/download/v0.14.16/KameronSushi-Escritorio-0.14.16-win-x64.zip",
-  "sha256": "4AC8AF14561CCACAA8C663BE01E1C4E731DFAA98FDC8BA065133EBC9A01C5F3A",
+  "version": "0.14.17",
+  "url": "https://github.com/NicolasContrerasRios/KameronSushi-Releases/releases/download/v0.14.17/KameronSushi-Escritorio-0.14.17-win-x64.zip",
+  "sha256": "EF94D91BFAF05110A8D1E0980E07807A877193B8FFF4CFEBF34D516171FA18BB",
   "mandatory": false,
   "minimumVersion": "0.9.0",
-  "notes": "Caja adaptada a media pantalla con nombres completos y columnas según el espacio. Números sin ingredientes en lista con desplazamiento táctil, sin paginadores. Avance automático al elegir número, envoltura y salsa. Conserva revisión de promociones, recargos y límites de repetición."
+  "notes": "Cocina con una sola lista para retiro y delivery, tarjetas más grandes y números/envolturas como en la comanda. Productos iguales agrupados y cantidades por número en promociones. Conserva salsas, aderezos y bebidas. Menos consultas innecesarias y controles más estables al redimensionar caja."
 }

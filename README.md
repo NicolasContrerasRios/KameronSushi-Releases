@@ -5,10 +5,10 @@ Kameron Sushi. No contiene el código fuente, credenciales ni datos del restaura
 
 ## Aplicación de escritorio
 
-La versión piloto actual es **0.14.16** para Windows 10/11 de 64 bits.
+La versión piloto actual es **0.14.17** para Windows 10/11 de 64 bits.
 
 1. Abre la sección [Releases](https://github.com/NicolasContrerasRios/KameronSushi-Releases/releases).
-2. Descarga `KameronSushi-Escritorio-0.14.16-win-x64.zip`.
+2. Descarga `KameronSushi-Escritorio-0.14.17-win-x64.zip`.
 3. Extrae el ZIP completo.
 4. Ejecuta `Instalar-KameronSushi.cmd`.
 
@@ -74,6 +74,11 @@ Los números se muestran sin ingredientes en una lista con desplazamiento tácti
 Al tocar número, envoltura y salsa el flujo avanza automáticamente. Las promociones conservan
 la revisión final para corregir selecciones, los recargos y el límite de repetición.
 
+La versión 0.14.17 reúne retiro y delivery en una sola lista de Cocina, ordenada por llegada.
+Las tarjetas y el texto son más grandes; rolls y promociones muestran número y envoltura
+como en la comanda, sin ingredientes. Agrupa productos iguales y conserva salsas, aderezos
+y bebidas. Incluye menos consultas innecesarias y evita reconstruir las opciones al redimensionar caja.
+
 ## Seguridad
 
 - No publiques contraseñas, tokens, archivos `.jks`, configuraciones privadas ni respaldos.
@@ -84,4 +89,5 @@ la revisión final para corregir selecciones, los recargos y el límite de repet
 
 `latest.json` es el manifiesto estable que consultará el actualizador de la aplicación. Se debe
 modificar únicamente después de publicar y comprobar una Release nueva.
+
 
