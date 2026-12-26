@@ -1,8 +1,8 @@
 {
-  "version": "0.14.17",
-  "url": "https://github.com/NicolasContrerasRios/KameronSushi-Releases/releases/download/v0.14.17/KameronSushi-Escritorio-0.14.17-win-x64.zip",
-  "sha256": "EF94D91BFAF05110A8D1E0980E07807A877193B8FFF4CFEBF34D516171FA18BB",
+  "version": "0.14.18",
+  "url": "https://github.com/NicolasContrerasRios/KameronSushi-Releases/releases/download/v0.14.18/KameronSushi-Escritorio-0.14.18-win-x64.zip",
+  "sha256": "776CAA68B47191EDE2C4993E9043B79894AC3554BF0D108733ADA7F7D927D600",
   "mandatory": false,
   "minimumVersion": "0.9.0",
-  "notes": "Cocina con una sola lista para retiro y delivery, tarjetas más grandes y números/envolturas como en la comanda. Productos iguales agrupados y cantidades por número en promociones. Conserva salsas, aderezos y bebidas. Menos consultas innecesarias y controles más estables al redimensionar caja."
+  "notes": "Pedidos incluye Ver detalle del pedido para consultar productos, opciones, cantidades, importes, pagos y datos de entrega. Por pagar también aparece en la barra inferior del cobro. Se evita mostrar detalles de una selección anterior y un fallo del historial ya no impide consultar el pedido."
 }
