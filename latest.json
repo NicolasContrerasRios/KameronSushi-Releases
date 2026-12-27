@@ -1,8 +1,8 @@
 {
-  "version": "0.14.18",
-  "url": "https://github.com/NicolasContrerasRios/KameronSushi-Releases/releases/download/v0.14.18/KameronSushi-Escritorio-0.14.18-win-x64.zip",
-  "sha256": "776CAA68B47191EDE2C4993E9043B79894AC3554BF0D108733ADA7F7D927D600",
+  "version": "0.14.19",
+  "url": "https://github.com/NicolasContrerasRios/KameronSushi-Releases/releases/download/v0.14.19/KameronSushi-Escritorio-0.14.19-win-x64.zip",
+  "sha256": "63D5C16A9400E42ABA9515238C8FE0443EFFE236C4EDF6B0CFF27E7376DA22D0",
   "mandatory": false,
   "minimumVersion": "0.9.0",
-  "notes": "Pedidos incluye Ver detalle del pedido para consultar productos, opciones, cantidades, importes, pagos y datos de entrega. Por pagar también aparece en la barra inferior del cobro. Se evita mostrar detalles de una selección anterior y un fallo del historial ya no impide consultar el pedido."
+  "notes": "Solicitudes nuevas con timbre de 3,2 segundos, sin repetir avisos al actualizar ni superponer sonidos. Hand rolls sin número ni envoltura en Cocina y comanda. Cobro de pedidos Android por pagar desde Caja > Pedidos, sin repetir la comanda."
 }

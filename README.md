@@ -5,10 +5,10 @@ Kameron Sushi. No contiene el código fuente, credenciales ni datos del restaura
 
 ## Aplicación de escritorio
 
-La versión piloto actual es **0.14.18** para Windows 10/11 de 64 bits.
+La versión piloto actual es **0.14.19** para Windows 10/11 de 64 bits.
 
 1. Abre la sección [Releases](https://github.com/NicolasContrerasRios/KameronSushi-Releases/releases).
-2. Descarga `KameronSushi-Escritorio-0.14.18-win-x64.zip`.
+2. Descarga `KameronSushi-Escritorio-0.14.19-win-x64.zip`.
 3. Extrae el ZIP completo.
 4. Ejecuta `Instalar-KameronSushi.cmd`.
 
@@ -83,6 +83,12 @@ La versión 0.14.18 agrega «Ver detalle del pedido» en Caja > Pedidos, con pro
 opciones, cantidades, importes, pagos, cliente y entrega en una ventana amplia.
 «Por pagar» también aparece en la barra inferior al cobrar. Evita detalles de selecciones
 anteriores y permite consultar el pedido aunque falle su historial de estados.
+
+La versión 0.14.19 avisa con un timbre de 3,2 segundos cuando llegan solicitudes nuevas,
+incluso mientras se atiende en Caja. No repite el sonido por actualizar la misma solicitud.
+Los hand rolls ya no muestran número ni envoltura en Cocina o comanda, conservando salsas
+y aderezos. Permite cobrar pedidos Android por pagar desde Caja > Pedidos > Cobrar,
+conservando el pedido e imprimiendo únicamente el comprobante al completar el pago.
 
 ## Seguridad
 
