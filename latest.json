@@ -1,8 +1,8 @@
 {
-  "version": "0.14.20",
-  "url": "https://github.com/NicolasContrerasRios/KameronSushi-Releases/releases/download/v0.14.20/KameronSushi-Escritorio-0.14.20-win-x64.zip",
-  "sha256": "8F827AA5EAB9FD336AB0E79015D7C06181D07C2021063EBD3F4A028D47ADAB84",
+  "version": "0.14.21",
+  "url": "https://github.com/NicolasContrerasRios/KameronSushi-Releases/releases/download/v0.14.21/KameronSushi-Escritorio-0.14.21-win-x64.zip",
+  "sha256": "4C66C08FF76BA1808976D7C8463A9AC2CBB5AD75934800EE61A91D66F35D04F5",
   "mandatory": false,
   "minimumVersion": "0.9.0",
-  "notes": "Timbre ding-dong dos veces para solicitudes nuevas. Caja > Pedidos permite Marcar listo sin alterar pagos pendientes. Volver a caja junto a Actualizar. Notas opcionales de Android en detalle del pedido y comanda impresa. Limpieza de publicidad retirada."
+  "notes": "Nuevo apartado Administración > Aderezos para agregar, renombrar, activar y desactivar aderezos gratuitos por producto. Caja usa las opciones disponibles y omite el paso si no hay ninguna. Conserva los aderezos en los detalles, la comanda y las ventas sin conexión."
 }
