@@ -5,10 +5,10 @@ Kameron Sushi. No contiene el código fuente, credenciales ni datos del restaura
 
 ## Aplicación de escritorio
 
-La versión piloto actual es **0.14.21** para Windows 10/11 de 64 bits.
+La versión piloto actual es **0.14.22** para Windows 10/11 de 64 bits.
 
 1. Abre la sección [Releases](https://github.com/NicolasContrerasRios/KameronSushi-Releases/releases).
-2. Descarga `KameronSushi-Escritorio-0.14.21-win-x64.zip`.
+2. Descarga `KameronSushi-Escritorio-0.14.22-win-x64.zip`.
 3. Extrae el ZIP completo.
 4. Ejecuta `Instalar-KameronSushi.cmd`.
 
@@ -113,3 +113,7 @@ La versión 0.14.21 agrega Administración > Aderezos: permite configurar hasta 
 por producto, cambiar nombres y activar o desactivar su disponibilidad. Caja y Android actualizados
 usan esta configuración. Los productos sin opciones disponibles omiten el paso y siguen vendiéndose.
 Los pedidos anteriores y las ventas sin conexión conservan los aderezos elegidos.
+
+La versión 0.14.22 reemplaza la tabla de aderezos por tarjetas cuadradas azules en varias columnas.
+Selecciona una tarjeta para desactivar o activar la opción con guardado inmediato, sin borrarla.
+Agregar aderezo y Editar nombre abren formularios breves. Conserva una vista cómoda en ventanas pequeñas.

@@ -1,8 +1,8 @@
 {
-  "version": "0.14.21",
-  "url": "https://github.com/NicolasContrerasRios/KameronSushi-Releases/releases/download/v0.14.21/KameronSushi-Escritorio-0.14.21-win-x64.zip",
-  "sha256": "4C66C08FF76BA1808976D7C8463A9AC2CBB5AD75934800EE61A91D66F35D04F5",
+  "version": "0.14.22",
+  "url": "https://github.com/NicolasContrerasRios/KameronSushi-Releases/releases/download/v0.14.22/KameronSushi-Escritorio-0.14.22-win-x64.zip",
+  "sha256": "608198BF1D35EF48561AD7DDC92B29A33249F8C62407B2E55E0DD24190054A9D",
   "mandatory": false,
   "minimumVersion": "0.9.0",
-  "notes": "Nuevo apartado Administración > Aderezos para agregar, renombrar, activar y desactivar aderezos gratuitos por producto. Caja usa las opciones disponibles y omite el paso si no hay ninguna. Conserva los aderezos en los detalles, la comanda y las ventas sin conexión."
+  "notes": "Administración > Aderezos ahora usa tarjetas cuadradas azules en varias columnas. Selecciona una tarjeta y pulsa Desactivar o Activar para guardar su disponibilidad en Caja y Android. Agregar aderezo y Editar nombre abren formularios breves. Vista adaptable a ventanas pequeñas."
 }
